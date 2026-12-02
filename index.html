@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>TaskFlow</h1>
+            <p>Organize your day, one task at a time.</p>
+        </header>
+
+        <form id="taskForm">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="What needs to be done?"
+                autocomplete="off"
+            >
+            <button type="submit">Add Task</button>
+        </form>
+
+        <section class="summary">
+            <h2>My Tasks</h2>
+            <p id="count">0 tasks remaining</p>
+        </section>
+
+        <nav class="filters">
+            <button type="button" data-filter="all" class="active">All</button>
+            <button type="button" data-filter="active">Active</button>
+            <button type="button" data-filter="done">Done</button>
+        </nav>
+
+        <ul id="taskList"></ul>
+
+        <footer>
+            <button type="button" id="clearCompleted">
+                Clear Completed
+            </button>
+        </footer>
+    </main>
+
+</body>
+</html>
